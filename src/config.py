@@ -1,7 +1,7 @@
 """Project-wide paths and constants."""
 from pathlib import Path
 
-ROOT = Path(_file_).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 REPORTS = ROOT / "reports"
 FIGURES = REPORTS / "figures"

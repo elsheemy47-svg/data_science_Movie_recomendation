@@ -44,4 +44,3 @@ def load_boxoffice() -> pd.DataFrame:
 def load_boxoffice_classification() -> pd.DataFrame:
     """Same films plus the binary target `Start_Tech_Oscar`."""
     return _clean_boxoffice(pd.read_csv(CLASSIFICATION_CSV))
-
