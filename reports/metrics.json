@@ -1,0 +1,138 @@
+{
+  "imdb_films": 999,
+  "recommender_eval": {
+    "random": {
+      "genre_jaccard@10": 0.172,
+      "director_recall@10": 0.015,
+      "avg_rating": 6.721,
+      "diversity": 0.992,
+      "coverage": 1.0
+    },
+    "genre only": {
+      "genre_jaccard@10": 0.882,
+      "director_recall@10": 0.073,
+      "avg_rating": 6.731,
+      "diversity": 0.984,
+      "coverage": 0.843
+    },
+    "plot only": {
+      "genre_jaccard@10": 0.247,
+      "director_recall@10": 0.062,
+      "avg_rating": 6.71,
+      "diversity": 0.955,
+      "coverage": 1.0
+    },
+    "plot+genre": {
+      "genre_jaccard@10": 0.876,
+      "director_recall@10": 0.104,
+      "avg_rating": 6.698,
+      "diversity": 0.98,
+      "coverage": 0.989
+    },
+    "full content": {
+      "genre_jaccard@10": 0.85,
+      "director_recall@10": 0.671,
+      "avg_rating": 6.723,
+      "diversity": 0.981,
+      "coverage": 0.994
+    },
+    "hybrid (a=0.15)": {
+      "genre_jaccard@10": 0.84,
+      "director_recall@10": 0.643,
+      "avg_rating": 7.262,
+      "diversity": 0.983,
+      "coverage": 0.964
+    },
+    "hybrid (a=0.35)": {
+      "genre_jaccard@10": 0.674,
+      "director_recall@10": 0.497,
+      "avg_rating": 7.955,
+      "diversity": 0.987,
+      "coverage": 0.607
+    }
+  },
+  "boxoffice_best_model": "Gradient boosting",
+  "boxoffice_regression": {
+    "Baseline (mean)": {
+      "cv_r2": -0.011,
+      "cv_r2_std": 0.011,
+      "test_r2": -0.025,
+      "test_mae": 12595.205,
+      "test_rmse": 17386.978
+    },
+    "Linear": {
+      "cv_r2": 0.655,
+      "cv_r2_std": 0.091,
+      "test_r2": 0.596,
+      "test_mae": 7803.699,
+      "test_rmse": 10916.492
+    },
+    "Ridge": {
+      "cv_r2": 0.664,
+      "cv_r2_std": 0.09,
+      "test_r2": 0.603,
+      "test_mae": 7692.672,
+      "test_rmse": 10824.257
+    },
+    "Decision tree": {
+      "cv_r2": 0.709,
+      "cv_r2_std": 0.076,
+      "test_r2": 0.687,
+      "test_mae": 6860.088,
+      "test_rmse": 9611.546
+    },
+    "Random forest": {
+      "cv_r2": 0.789,
+      "cv_r2_std": 0.071,
+      "test_r2": 0.85,
+      "test_mae": 4509.063,
+      "test_rmse": 6646.102
+    },
+    "AdaBoost": {
+      "cv_r2": 0.802,
+      "cv_r2_std": 0.056,
+      "test_r2": 0.833,
+      "test_mae": 4773.035,
+      "test_rmse": 7023.622
+    },
+    "Gradient boosting": {
+      "cv_r2": 0.84,
+      "cv_r2_std": 0.052,
+      "test_r2": 0.895,
+      "test_mae": 3973.432,
+      "test_rmse": 5571.412
+    }
+  },
+  "oscar_classification": {
+    "Baseline (majority)": {
+      "cv_accuracy": 0.545,
+      "cv_auc": 0.5,
+      "test_accuracy": 0.549
+    },
+    "Logistic": {
+      "cv_accuracy": 0.658,
+      "cv_auc": 0.706,
+      "test_accuracy": 0.647
+    },
+    "Decision tree": {
+      "cv_accuracy": 0.569,
+      "cv_auc": 0.603,
+      "test_accuracy": 0.569
+    },
+    "Random forest": {
+      "cv_accuracy": 0.636,
+      "cv_auc": 0.694,
+      "test_accuracy": 0.647
+    },
+    "AdaBoost": {
+      "cv_accuracy": 0.646,
+      "cv_auc": 0.685,
+      "test_accuracy": 0.637
+    },
+    "Gradient boosting": {
+      "cv_accuracy": 0.599,
+      "cv_auc": 0.664,
+      "test_accuracy": 0.657
+    }
+  }
+}

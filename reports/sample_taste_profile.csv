@@ -1,0 +1,11 @@
+Title,Year,Genre,Director,Rating,Metascore,Similarity,Score,Closest liked film
+The Prestige,2006,"Drama,Mystery,Sci-Fi",Christopher Nolan,8.5,66.0,0.308,0.391,Interstellar
+Inception,2010,"Action,Adventure,Sci-Fi",Christopher Nolan,8.8,74.0,0.222,0.331,Interstellar
+The Dark Knight Rises,2012,"Action,Thriller",Christopher Nolan,8.5,78.0,0.223,0.321,The Dark Knight
+La La Land,2016,"Comedy,Drama,Music",Damien Chazelle,8.3,93.0,0.234,0.311,Whiplash
+The Martian,2015,"Adventure,Drama,Sci-Fi",Ridley Scott,8.0,80.0,0.215,0.294,Interstellar
+Gran Torino,2008,Drama,Clint Eastwood,8.2,,0.207,0.293,Whiplash
+Slumdog Millionaire,2008,Drama,Danny Boyle,8.0,86.0,0.207,0.288,Whiplash
+Room,2015,Drama,Lenny Abrahamson,8.2,86.0,0.211,0.288,Whiplash
+The Help,2011,Drama,Tate Taylor,8.1,62.0,0.207,0.286,Whiplash
+Jagten,2012,Drama,Thomas Vinterberg,8.3,76.0,0.207,0.284,Whiplash
